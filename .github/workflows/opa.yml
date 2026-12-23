@@ -8,6 +8,8 @@ jobs:
     steps:
     - name: Check out repository code
       uses: actions/checkout@a37ce9120846195fa4ece8f58b268e6043cb2f26 # v3.7.0
+      with:
+        persist-credentials: false
 
     - name: Setup OPA
       uses: open-policy-agent/setup-opa@b2b258e089860efaadaaf71bf6e3aecb4a3eeff1 # v2.4.0
